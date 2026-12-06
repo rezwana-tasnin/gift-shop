@@ -57,7 +57,6 @@ export default function CheckoutPage() {
     const next = {}
     if (!form.name.trim()) next.name = 'Please enter your name'
     if (!/^\S+@\S+\.\S+$/.test(form.email)) next.email = 'Enter a valid email'
-    if (!/^(\+?88)?01[3-9]\d{8}$/.test(form.phone.replace(/[\s-]/g, ''))) next.phone = 'Enter a valid BD phone number'
     if (form.address.trim().length < 8) next.address = 'Please enter a full address'
     if (!form.city.trim()) next.city = 'Enter your city'
     setErrors(next)
